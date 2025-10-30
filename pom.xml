@@ -1,0 +1,37 @@
+<!-- Fichier de configuration Maven -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             http://maven.apache.org/maven-v4_0_0.xsd">
+
+  <!-- Version du modèle POM -->
+  <modelVersion>4.0.0</modelVersion>
+
+  <!-- Informations de base sur le projet -->
+  <groupId>com.example</groupId>
+  <artifactId>demo</artifactId>
+  <version>1.0-SNAPSHOT</version>
+
+  <!-- Dépendances utilisées par le projet -->
+  <dependencies>
+    <!-- Dépendance pour JUnit 5 (tests unitaires) -->
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <version>5.9.2</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+
+  <!-- Configuration du build -->
+  <build>
+    <plugins>
+      <!-- Plugin pour exécuter les tests -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.0.0-M7</version>
+      </plugin>
+    </plugins>
+  </build>
+</project>
